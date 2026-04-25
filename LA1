@@ -1,0 +1,6 @@
+def student_info():
+    print("Name: Carl James r. Oiva. ")
+    print("Section: BSIT - 1B. ")
+    print("Hobbies: Playing Online Games. ")
+student_info()
+student_info()
